@@ -39,7 +39,8 @@ public class ExamService : IExamService
     
     public async Task<List<CategoryDTO>> GetAllAsync()
     {
-        return await _repository.GetAllAsync();
+        var result = await _repository.GetAllAsync();
+        return result;
     }
 
     public async Task<List<CategoryDTO>> GetFilteredQuestions(FilterDTO data)

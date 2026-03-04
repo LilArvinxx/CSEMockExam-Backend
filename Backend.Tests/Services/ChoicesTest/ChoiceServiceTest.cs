@@ -49,7 +49,7 @@ namespace Backend.Tests.Services.ChoicesTest
                 IsCorrect = true
             };
 
-            // Act
+         
 
             await _service.UpdateChoiceAsync(1, dto);
 
